@@ -1,8 +1,8 @@
 class PocketBox < Formula
   desc "Tiny Nokia-style terminal games and pets to play while your coding agent works"
   homepage "https://github.com/garimatanejaa/pocket-box"
-  url "https://registry.npmjs.org/pocket-box/-/pocket-box-0.2.0.tgz"
-  sha256 "acc2f76ad5085b4813e3e937e8b6ee0d671a77a2fdc1527f9532ad1e9fcd641e"
+  url "https://registry.npmjs.org/pocket-box/-/pocket-box-0.2.1.tgz"
+  sha256 "ad3a4c63f58627af27266cd087dad36f89ff1eff2213c68ed41aadfddb182c64"
   license "MIT"
 
   depends_on "node"
