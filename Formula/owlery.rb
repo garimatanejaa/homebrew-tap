@@ -1,8 +1,8 @@
 class Owlery < Formula
   desc "News in your Claude Code and Codex status line, to read while they work"
   homepage "https://github.com/garimatanejaa/owlery"
-  url "https://github.com/garimatanejaa/owlery/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "ec84204c176740f9b5d6a7cc2c821d22ae06cf488c0356297bae6199670294c2"
+  url "https://github.com/garimatanejaa/owlery/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "066481a6c1a1ea55a2c94a57f3668f92e0ecd65aaa2a416bd7b2798aedd0bb91"
   license "MIT"
 
   depends_on "node"
