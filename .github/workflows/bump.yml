@@ -15,11 +15,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: scripts/bump-npm-formula.sh Formula/pocket-box.rb pocket-box
+      - run: scripts/bump-github-formula.sh Formula/owlery.rb garimatanejaa/owlery
       - name: Commit if changed
         run: |
           git diff --quiet && exit 0
-          VERSION="$(sed -nE 's|.*pocket-box-([0-9][^"]*)\.tgz.*|\1|p' Formula/pocket-box.rb)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "pocket-box ${VERSION}"
+          git commit -am "Update formulae"
           git push

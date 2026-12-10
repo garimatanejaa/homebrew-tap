@@ -11,5 +11,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: brew tap garimatanejaa/tap "$GITHUB_WORKSPACE"
-      - run: brew install garimatanejaa/tap/pocket-box
-      - run: brew test garimatanejaa/tap/pocket-box
+      - run: brew install garimatanejaa/tap/pocket-box garimatanejaa/tap/owlery
+      - run: brew test garimatanejaa/tap/pocket-box garimatanejaa/tap/owlery
